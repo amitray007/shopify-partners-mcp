@@ -1,6 +1,6 @@
 {
   "name": "shopify-partners-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Read-only MCP server for the Shopify Partner API: apps, earnings, install and billing events, subscriptions.",
   "keywords": [
     "mcp",
